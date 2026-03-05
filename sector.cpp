@@ -4,12 +4,12 @@ int main() {
     setlocale(LC_ALL, "RUSSIAN");
     int arr[10]{ 1,2,3,4,5,6,7,8,9,10 };
     int min=arr[0]; int max=arr[0];
-    std::cout << "Ìàññèâ: ";
+    std::cout << "ÐœÐ°ÑÑÐ¸Ð²: ";
     for (auto el : arr) {
         std::cout << el << " ";
         if (el < min) min = el;
         if (el > max) max = el;
     }
-    std::cout << "\nÌèíèìàëüíûé ýëåìåíò: " << min << "\n";
-    std::cout << "Ìàêñèìàëüíûé ýëåìåíò: " << max << "\n";
+    std::cout << "\nÐœÐ¸Ð½Ð¸Ð¼Ð°Ð»ÑŒÐ½Ñ‹Ð¹ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚: " << min << "\n";
+    std::cout << "ÐœÐ°ÐºÑÐ¸Ð¼Ð°Ð»ÑŒÐ½Ñ‹Ð¹ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚: " << max << "\n";
 }
